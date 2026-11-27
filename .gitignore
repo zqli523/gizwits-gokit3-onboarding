@@ -1,0 +1,4 @@
+references/default-demo-private.md
+references/*private*
+*.secret
+*.qr.txt
